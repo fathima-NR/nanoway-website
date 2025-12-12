@@ -1,0 +1,95 @@
+/* Main Container */
+.sira-container {
+    background: #ffffff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+   
+  }
+  
+  /* Image Styling */
+  .sira-logo {
+    max-width: 100%;
+    height: auto;
+    max-height: 80px;
+
+  }
+  
+  /* Info Section */
+  .sira-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 15px;
+  }
+  
+  /* Individual Sections */
+  .sira-section {
+    flex: 1;
+  }
+  
+  /* Headings */
+  .sira-heading {
+    font-size: 14px;
+    font-weight: 700;
+    font-family: "Lora", serif;
+    color: #b30000;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+  }
+  
+  /* Contact & Address */
+  .sira-contact,
+  .sira-address,
+  .sira-phone {
+    font-size: 13px;
+    color: #333;
+    font-family: "Lora", serif;
+    margin: 3px 0;
+    text-align:center !important;
+  }
+  
+  /* Quote Button */
+  .sira-btn {
+    background: linear-gradient(90deg, #ff3b3b, #b30000);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: "Lora", serif;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .sira-btn:hover {
+    background: linear-gradient(90deg, #b30000, #ff3b3b);
+    transform: scale(1.05);
+    box-shadow: 0px 4px 8px rgba(255, 59, 59, 0.6);
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .sira-container {
+      text-align: center;
+    }
+  
+    .sira-logo {
+      max-height: 60px;
+    }
+  
+    .sira-info {
+      flex-direction: column;
+      margin-top: 20px;
+      text-align: center;
+    }
+  
+    .sira-btn {
+     padding: 10px 18px;
+      margin-top: 20px;
+
+    }
+  }
+  

@@ -1,0 +1,89 @@
+/* Background Section */
+.whyus-bg {
+  background: linear-gradient(135deg, #1a1a1a, #2c2c2c);
+  padding-bottom: 3rem;
+  overflow-y: hidden !important;
+
+}
+.whyus-container {
+  text-align: center; /* Center align the heading */
+
+}
+/* Heading */
+.whyus-heading {
+  font-size: 2rem; /* Well-balanced size */
+  font-weight: 700;  font-family: 'Lora', serif;
+  text-transform: uppercase;
+color: #ff0000;
+  letter-spacing: 1px;
+  position: relative;
+  display: inline-block;
+}
+
+.whyus-heading::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background: #b63745;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+.label{
+text-align: center !important;
+
+}
+/* Border Box - Luxury Card Effect */
+.border-box {
+  background: rgba(255, 255, 255, 0.05); /* Glassmorphism effect */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  text-align: center;
+  padding: 2rem 1rem;
+
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+}
+
+/* Hover Effects */
+.border-box:hover {
+  transform: scale(1.08) !important;
+  background: rgba(220, 59, 15, 0.2);
+  box-shadow: 0 10px 30px rgba(112, 35, 16, 0.3);
+  z-index: 100;
+}
+
+/* Icon Images */
+.icon-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  transition: transform 0.4s ease-in-out;
+}
+
+/* Hover Animation for Icons */
+.border-box:hover .icon-img {
+  transform: scale(1.2) rotate(5deg);
+}
+
+/* Text Content */
+.content h5 {
+  color: #ff0000;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  font-family: "lora"
+}
+
+.content p {
+  font-size: 1rem;
+  color: #e0e0e0;
+  line-height: 1.5;
+    font-family: "lora"
+}
+@media (max-width: 768px) {
+  .whyus-heading {
+    font-size: 1.8rem; }
+
+}

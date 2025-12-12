@@ -1,0 +1,207 @@
+/* General Layout */
+.contact-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+
+    color: black;
+  }
+  
+  /* Left Side - Contact Details */
+  .contact-info {
+    width: 40%;
+    text-align: left;
+    padding-right: 40px;
+  }
+  
+  .contact-info h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    font-weight: 600;
+ font-family: "lora";
+    color: #ff0000;
+  }
+  
+  .contact-info p {
+    font-size: 26px;
+    margin-bottom: 15px;
+   font-family: "lora";
+   text-align: justify !important;
+  }
+  
+  .contact-info ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .contact-info li {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    display: flex;
+    align-items: start;
+  }
+  
+  .contact-info i {
+    margin-right: 10px;
+    color: #000000;
+    font-size: 20px;
+    
+  }
+  
+  .contact-info a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+  
+  font-family: "lora";
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .contact-info a:hover {
+    color: #ff0000;
+  }
+  
+  /* Right Side - Contact Form */
+  .contact-card {
+    background: #ffffff;
+    padding: 35px;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.5);
+  }
+  
+  .contact-card h2 {
+    font-size: 35px;
+    color: #ff0000;
+    font-weight: 700;
+    font-family: "lora";
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  
+  /* Form Styling */
+  .contact-card form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Two Inputs in the Same Row */
+  .input-row {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .input-row input {
+    width: 50%;
+    padding: 12px;
+    border: 1px solid #ff0000;
+    border-radius: 5px;
+    font-size: 14px;
+  color: #000000;
+    color: rgb(0, 0, 0);
+      font-family: "lora";
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .input-row input:focus {
+    border-color: white;
+    background: rgb(255, 255, 255);
+   
+  }
+  .input-row input:hover{
+    border-color:black ;
+   border: 1px black solid;
+  }
+  /* Message Field */
+  .contact-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ff0000;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+      font-family: "lora";
+    resize: none;
+    height: 100px;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .contact-card textarea:focus {
+    border-color: white;
+    background: rgb(255, 255, 255);
+  }
+   
+  .contact-card textarea:hover{
+    border: 1px solid black;
+  }
+  /* Submit Button */
+  .contact-card button{
+    margin-top: 10px;
+    padding: 12px 16px;
+    background: linear-gradient(90deg, #ff3b3b, #b30000);
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.3);
+    border: none;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: "lora";
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+  }
+  
+  /* Button Hover */
+  .contact-card button:hover {
+    background: linear-gradient(90deg, #b30000, #ff3b3b);
+    transform: scale(1.05);
+    box-shadow: 0px 4px 8px rgba(255, 59, 59, 0.6);
+  }
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .contact-container {
+      flex-direction: column;
+      text-align: center;
+    }
+    .contact-info p {
+      font-size: 20px;
+      margin-bottom: 15px;
+     font-family: "lora";
+     text-align: justify !important;
+    }
+    .contact-info {
+      width: 100%;
+      padding-right: 0;
+      margin-bottom: 20px;
+    }
+  
+    .contact-card {
+      width: 100%;
+    }
+  
+    .input-row {
+      flex-direction: column;
+    }
+  
+    .input-row input {
+      width: 100%;
+    }
+  }
+  /* Google Maps Section */
+.map-container {
+    text-align: center;
+    margin: auto;
+    width: 100%;
+
+  }
+  
+  @media (min-width: 768px) and (max-width: 1024px) {
+
+    .contact-card{
+      width: 60%;
+    }
+  }

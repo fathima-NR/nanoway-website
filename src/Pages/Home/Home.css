@@ -1,0 +1,43 @@
+.service-heading-container {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.service-heading {
+    font-size: 2rem; /* Well-balanced size */
+    font-weight: 700;
+    font-family: 'Lora', serif;
+    text-transform: uppercase;
+    color: #ff0000; /* Deep navy for a professional look */
+    letter-spacing: 1px;
+    position: relative;
+    display: inline-block;
+}
+
+.service-heading::after {
+    content: "";
+    display: block;
+    font-family: "Poppins";
+    width: 80px; /* Balanced underline width */
+    height: 3px;
+    background: #ff5733; /* Warm color accent */
+    margin: 8px auto 0;
+    border-radius: 2px;
+    transition: width 0.4s ease-in-out;
+}
+
+.service-heading:hover::after {
+    width: 100px; /* Smooth expansion effect */
+}
+
+.service-heading:hover {
+    color: #1a252f; /* Slightly darker for emphasis */
+}
+@media (max-width: 768px) {
+.Extra{
+    overflow-y: hidden !important;
+
+}
+.service-heading {
+    font-size: 1.8rem; }
+}

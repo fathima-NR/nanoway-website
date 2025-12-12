@@ -1,0 +1,178 @@
+/* Ensuring all images in the carousel are uniform */
+.carousel-item img {
+  width: 100%;
+  height: 500px; /* Set a fixed height */
+  object-fit: cover; /* Ensures images fill the area while maintaining aspect ratio */
+}
+
+/* Adding a black overlay on the images */
+.carousel-item {
+  position: relative;
+}
+
+/* .carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  z-index: 1;
+} */
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  pointer-events: none; /* Ensures it doesn't block interactions */
+}
+
+/* Centering the caption text */
+.carousel-caption {
+  position: absolute;
+  top: 40%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #ffffff; /* White text */
+  z-index: 4; /* Ensures the caption is above the black overlay */
+  background: none; /* Removes any unwanted background */
+  
+  opacity: 1; /* Initially hidden */
+  animation: fadeInUp 1s ease-in-out forwards;
+}
+.Extra{
+overflow-y: hidden;
+}
+/* Styling the headings */
+.carousel-caption h3 {
+  font-size: 28px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px black; /* Stronger shadow for better readability */
+  font-family: "poppins";
+  z-index: 4; /* Ensures the caption is above the black overlay */
+  opacity: 1;
+  transform: translateY(20px);
+  animation: slideUp 1s ease-in-out forwards 0.4s;
+}
+
+/* Styling the paragraph */
+.carousel-caption p {
+  font-size: 25px;
+  font-weight: bold;
+  z-index: 4; /* Ensures the caption is above the black overlay */
+  text-shadow: 2px 2px 4px black;
+  text-align: center !important;
+  font-family: 'Cormorant Garamond', serif;
+
+ 
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 1s ease-in-out forwards 0.5s;
+}
+
+/* Styling the button */
+.carousel-caption .btn {
+  margin-top: 10px;
+  padding: 10px 21px;
+  background: linear-gradient(90deg, #ff3b3b, #b30000);
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.3);
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 25px;
+  font-family: "lora";
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+/* Button Hover */
+.carousel-caption .btn:hover {
+  background: linear-gradient(90deg, #b30000, #ff3b3b);
+  transform: scale(1.05);
+  box-shadow: 0px 4px 8px rgba(255, 59, 59, 0.6);
+}
+
+/* Fade-in Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide-Up Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-caption {
+    top: 30%; /* Adjust position */
+    left: 10%; /* Center caption */
+    transform: translate(-50%, -50%);
+    z-index: 4; /* Ensures the caption is above the black overlay */
+    width: 80%; /* Restrict width */
+  }
+  .carousel-caption h3 {
+    font-size: 23px;
+    z-index: 4; /* Ensures the caption is above the black overlay */
+  }
+  
+  /* Styling the paragraph */
+  .carousel-caption p {
+    font-size: 18px;
+    padding-inline: 15px;
+    z-index: 4; /* Ensures the caption is above the black overlay */
+  }
+  .carousel-item img {
+    width: 100%;
+    height: 320px; /* Set a fixed height */
+    object-fit: cover; /* Ensures images fill the area while maintaining aspect ratio */
+  }
+  .carousel-caption .btn {
+    margin-top: 10px;
+    padding: 9px 19px;
+    background: linear-gradient(90deg, #ff3b3b, #b30000);
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.3);
+    border: none;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 25px;
+    font-family: "lora";
+    color: #fff;
+    z-index: 4; /* Ensures the caption is above the black overlay */
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+  }
+}
+
+/* Media Query for Mobile Devices (≤576px) */
+@media (max-width: 576px) {
+  .carousel-caption {
+    top: 30%; /* Move caption down slightly */
+    left: 6%;
+    transform: translate(-50%, -50%);
+    font-size: 14px; /* Further reduce font size */
+    width: 90%; /* Increase width for better text wrapping */
+    text-align: center; /* Ensure centered text */
+  }
+}
+

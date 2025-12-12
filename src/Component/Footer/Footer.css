@@ -1,0 +1,40 @@
+.footer {
+    background: #222;
+    color: #ddd !important;
+  font-family: "lora"
+  }
+  .small{
+    font-size: 13px;
+  }
+  .footer-heading {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+
+    color: red;
+  }
+  .footer-link {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 13px;
+    transition: transform 0.2s ease, color 0.2s ease;
+    display: inline-block; /* Ensures transform works properly */
+  }
+  
+  .footer-link:hover {
+    color: red;
+    transform: scale(1.05) !important;
+
+  }
+  
+  .footer ul {
+    padding-left: 0;
+  }
+  
+  .footer ul li {
+    list-style: none;
+    margin-bottom: 0.5rem;
+  }
+  .social-icon{
+    font-size: 20px;
+  }
